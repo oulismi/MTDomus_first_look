@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- MTDomus logo on its white rounded tile (browser tab). Drawing: public/brand/logo.svg -->
+  <rect width="256" height="256" rx="56" fill="#FFFFFF"/>
+  <g transform="translate(18 17)">
+    <g stroke-linejoin="round" stroke-width="3">
+      <path d="M17 99 L59 74 V187 L17 199 Z" fill="#2F6BB2" stroke="#2F6BB2"/>
+      <path d="M70 41 L112 18 V133 L70 172 Z" fill="#2F6BB2" stroke="#2F6BB2"/>
+      <path d="M124 11 L168 38 V112 L150 100 L124 123 Z" fill="#13305E" stroke="#13305E"/>
+      <path d="M71 187 L152 113 L190 145 V136 L208 149 V203 L191 196 V168 L152 135 L100 183 Z" fill="#13305E" stroke="#13305E"/>
+    </g>
+    <g fill="#FFFFFF">
+      <path d="M32 117 L46 110 V118 L32 125 Z"/>
+      <path d="M32 130 L46 123 V131 L32 138 Z"/>
+      <path d="M85 62 L98 54 V66 L85 71 Z"/>
+      <path d="M85 84 L98 76 V89 L85 94 Z"/>
+    </g>
+    <g fill="#13305E">
+      <rect x="142.5" y="163" width="9" height="9.5" rx="1.2"/>
+      <rect x="153.5" y="163" width="9" height="9.5" rx="1.2"/>
+      <rect x="142.5" y="174.5" width="9" height="9.5" rx="1.2"/>
+      <rect x="153.5" y="174.5" width="9" height="9.5" rx="1.2"/>
+    </g>
+    <path d="M4 221 Q110 165 216 221 Q110 191 4 221 Z" fill="#F59A42"/>
+  </g>
+</svg>
